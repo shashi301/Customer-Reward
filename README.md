@@ -49,5 +49,5 @@ This is a Spring Boot-based application for calculating rewards points for custo
 1. **Clone the repository**:
 
    ```bash
-   git clone https://github.com/yourusername/rewards-service.git
+   git clone https://github.com/shashi301/Customer-Rewards.git
    cd rewards-service
